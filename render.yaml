@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: funasia-franchise
+    runtime: python
+    buildCommand: echo "No build step"
+    startCommand: python3 server.py
+    envVars:
+      - key: MAILGUN_API_KEY
+        sync: false
